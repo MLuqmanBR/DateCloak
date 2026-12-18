@@ -1,0 +1,564 @@
+{
+  "archives/bz2.bz2": {
+    "category": "archives",
+    "format": "bz2",
+    "fs_atime_before": 981173106,
+    "fs_mtime_before": 981173106,
+    "md5": "dcae7f05a100ca0df9010a2e7cd18880",
+    "notes": "compressed single file; no embedded timestamp fields (filesystem timestamps only)",
+    "sentinel_expected": [],
+    "size": 72
+  },
+  "archives/gz.gz": {
+    "category": "archives",
+    "format": "gz",
+    "fs_atime_before": 981173106,
+    "fs_mtime_before": 981173106,
+    "md5": "0f75f7a0460a0dced8dd4fc7d0cd26bf",
+    "notes": "gzip single file with header mtime sentinel (intentionally NOT modified)",
+    "sentinel_expected": [
+      "gzip.mtime"
+    ],
+    "size": 65
+  },
+  "archives/rar.rar": {
+    "category": "archives",
+    "format": "rar",
+    "fs_atime_before": 981173106,
+    "fs_mtime_before": 981173106,
+    "md5": "a19da0e9c47e4155119620dc369869cc",
+    "notes": "RAR4 archive (ExifTool ZIP.rar sample; one 5-byte entry 1.txt)",
+    "sentinel_expected": [
+      "RAR entry date (intentionally NOT modified per user rule)"
+    ],
+    "size": 74
+  },
+  "archives/sevenz.7z": {
+    "category": "archives",
+    "format": "7z",
+    "fs_atime_before": 981173106,
+    "fs_mtime_before": 981173106,
+    "md5": "e769e8744eeb31cfb5e9967c4bccedaf",
+    "notes": "archive with payload; 7z stores tc/ta/tm per entry (intentionally NOT modified per user rule)",
+    "sentinel_expected": [
+      "7z.entry_ctime",
+      "7z.entry_atime",
+      "7z.entry_mtime"
+    ],
+    "size": 199
+  },
+  "archives/tar.tar": {
+    "category": "archives",
+    "format": "tar",
+    "fs_atime_before": 981173106,
+    "fs_mtime_before": 981173106,
+    "md5": "ab776bcad85078746214d7a2bd2c1a6f",
+    "notes": "pax tar with payload (entry timestamps intentionally NOT modified)",
+    "sentinel_expected": [
+      "tar.mtime",
+      "tar.pax.atime/ctime?"
+    ],
+    "size": 10240
+  },
+  "archives/targz.tar.gz": {
+    "category": "archives",
+    "format": "tar.gz",
+    "fs_atime_before": 981173106,
+    "fs_mtime_before": 981173106,
+    "md5": "d50d192d34a145dead145790bafe7fca",
+    "notes": "gzip(tar) with header mtime sentinel (intentionally NOT modified)",
+    "sentinel_expected": [
+      "gzip.mtime"
+    ],
+    "size": 239
+  },
+  "archives/xz.xz": {
+    "category": "archives",
+    "format": "xz",
+    "fs_atime_before": 981173106,
+    "fs_mtime_before": 981173106,
+    "md5": "10bde3ee4bfe87889ea15a5d795c1674",
+    "notes": "compressed single file; no embedded timestamp fields (filesystem timestamps only)",
+    "sentinel_expected": [],
+    "size": 100
+  },
+  "archives/zip.zip": {
+    "category": "archives",
+    "format": "zip",
+    "fs_atime_before": 981173106,
+    "fs_mtime_before": 981173106,
+    "md5": "94c32a35eee842b76a27818bb6ab371a",
+    "notes": "archive with payload; ZIP entry dates + UT extras sentinel (intentionally NOT modified per user rule)",
+    "sentinel_expected": [
+      "zip.entry_times",
+      "zip.UT"
+    ],
+    "size": 189
+  },
+  "archives/zst.zst": {
+    "category": "archives",
+    "format": "zst",
+    "fs_atime_before": 981173106,
+    "fs_mtime_before": 981173106,
+    "md5": "e453228b0f40951ffee774fe160aa43e",
+    "notes": "compressed single file; no embedded timestamp fields (filesystem timestamps only)",
+    "sentinel_expected": [],
+    "size": 46
+  },
+  "audio/aiff.aiff": {
+    "category": "audio",
+    "format": "aiff",
+    "fs_atime_before": 981173106,
+    "fs_mtime_before": 981173106,
+    "md5": "c936e9db57164af1365ef34e5e2e9e83",
+    "notes": "AIFF with ID3 chunk sentinel dates",
+    "sentinel_expected": [
+      "TDRC",
+      "TDOR",
+      "TDRL",
+      "TDEN",
+      "TDTG"
+    ],
+    "size": 89460
+  },
+  "audio/flac.flac": {
+    "category": "audio",
+    "format": "flac",
+    "fs_atime_before": 981173106,
+    "fs_mtime_before": 981173106,
+    "md5": "302e955e5a93aa47960de14d51ab184b",
+    "notes": "Vorbis comments DATE/YEAR/ORIGINALDATE/RELEASEDATE/ENCODINGDATE sentinel",
+    "sentinel_expected": [
+      "DATE",
+      "YEAR",
+      "ORIGINALDATE",
+      "RELEASEDATE",
+      "ENCODINGDATE"
+    ],
+    "size": 20324
+  },
+  "audio/mp3.mp3": {
+    "category": "audio",
+    "format": "mp3",
+    "fs_atime_before": 981173106,
+    "fs_mtime_before": 981173106,
+    "md5": "f656d93ef3671899cd08fd8748afd13f",
+    "notes": "ID3v2.4 TDRC/TDOR/TDRL/TDEN/TDTG/TORY + ID3v1 year sentinel",
+    "sentinel_expected": [
+      "TDRC",
+      "TDOR",
+      "TDRL",
+      "TDEN",
+      "TDTG",
+      "TORY",
+      "ID3v1.year"
+    ],
+    "size": 6350
+  },
+  "audio/ogg.ogg": {
+    "category": "audio",
+    "format": "ogg/opus",
+    "fs_atime_before": 981173106,
+    "fs_mtime_before": 981173106,
+    "md5": "676459876bae4765ecbf41ea4ed4bbd6",
+    "notes": "OggOpus Vorbis comments sentinel dates",
+    "sentinel_expected": [
+      "DATE",
+      "YEAR",
+      "ORIGINALDATE",
+      "RELEASEDATE",
+      "ENCODINGDATE"
+    ],
+    "size": 8749
+  },
+  "audio/wav.wav": {
+    "category": "audio",
+    "format": "wav",
+    "fs_atime_before": 981173106,
+    "fs_mtime_before": 981173106,
+    "md5": "28fdcfef8fc4216a36aff61b9caa723e",
+    "notes": "RIFF WAVE with bext OriginationDate/Time + LIST/INFO ICRD sentinel",
+    "sentinel_expected": [
+      "bext.OriginationDate",
+      "bext.OriginationTime",
+      "INFO.ICRD"
+    ],
+    "size": 32748
+  },
+  "audio/wma.wma": {
+    "category": "audio",
+    "format": "wma",
+    "fs_atime_before": 981173106,
+    "fs_mtime_before": 981173106,
+    "md5": "b97afef7500dcd3ed6fd637f97588abb",
+    "notes": "ASF/WMA generated by ffmpeg with sentinel creation_time",
+    "sentinel_expected": [
+      "ASF CreationDate (FILETIME)"
+    ],
+    "size": 10260
+  },
+  "docs/docx.docx": {
+    "category": "docs",
+    "format": "docx",
+    "fs_atime_before": 981173106,
+    "fs_mtime_before": 981173106,
+    "md5": "3fb56285e0b3daf0e9cfd2f9a0440783",
+    "notes": "docProps/core.xml created/modified/lastPrinted sentinel + all ZIP entry dates",
+    "sentinel_expected": [
+      "core.created",
+      "core.modified",
+      "core.lastPrinted",
+      "zip.entry_times"
+    ],
+    "size": 36646
+  },
+  "docs/epub.epub": {
+    "category": "docs",
+    "format": "epub",
+    "fs_atime_before": 981173106,
+    "fs_mtime_before": 981173106,
+    "md5": "98b1dc083bc76382025709ddcfe6f276",
+    "notes": "OPF dcterms:modified + dc:date sentinel + ZIP entry dates",
+    "sentinel_expected": [
+      "dcterms.modified",
+      "dc.date",
+      "zip.entry_times"
+    ],
+    "size": 1443
+  },
+  "docs/odp.odp": {
+    "category": "docs",
+    "format": "odp",
+    "fs_atime_before": 981173106,
+    "fs_mtime_before": 981173106,
+    "md5": "1bd84e181673485dc42d821a00cd335d",
+    "notes": "OpenDocument Presentation (LibreOffice convert of round-1 pptx.pptx)",
+    "sentinel_expected": [
+      "ODF meta:creation-date",
+      "dc:date",
+      "ZIP entry dates"
+    ],
+    "size": 21803
+  },
+  "docs/ods.ods": {
+    "category": "docs",
+    "format": "ods",
+    "fs_atime_before": 981173106,
+    "fs_mtime_before": 981173106,
+    "md5": "aaf6ab282a9ea7ced49114aacde8a70d",
+    "notes": "OpenDocument Spreadsheet (ExifTool OpenDoc.ods sample, meta dates reset to sentinel)",
+    "sentinel_expected": [
+      "ODF meta:creation-date",
+      "dc:date",
+      "ZIP entry dates"
+    ],
+    "size": 6937
+  },
+  "docs/odt.odt": {
+    "category": "docs",
+    "format": "odt",
+    "fs_atime_before": 981173106,
+    "fs_mtime_before": 981173106,
+    "md5": "d928587a9d1cd8eea5bee30131ccf766",
+    "notes": "meta.xml meta:creation-date + dc:date sentinel + ZIP entry dates",
+    "sentinel_expected": [
+      "meta.creation-date",
+      "dc.date",
+      "zip.entry_times"
+    ],
+    "size": 1502
+  },
+  "docs/pdf.pdf": {
+    "category": "docs",
+    "format": "pdf",
+    "fs_atime_before": 981173106,
+    "fs_mtime_before": 981173106,
+    "md5": "729972612230c6affbe4bd2348ce3f14",
+    "notes": "PDF Info /CreationDate + /ModDate and XMP dates sentinel",
+    "sentinel_expected": [
+      "Info.CreationDate",
+      "Info.ModDate",
+      "XMP.CreateDate",
+      "XMP.ModifyDate",
+      "XMP.MetadataDate",
+      "XMP.pdf.CreationDate",
+      "XMP.pdf.ModDate",
+      "XMP.xmpMM.CreateDate",
+      "XMP.xmpMM.ModifyDate",
+      "XMP.dc.date"
+    ],
+    "size": 2691
+  },
+  "docs/pptx.pptx": {
+    "category": "docs",
+    "format": "pptx",
+    "fs_atime_before": 981173106,
+    "fs_mtime_before": 981173106,
+    "md5": "8094369c60f98340f1bb669251c7dab7",
+    "notes": "docProps/core.xml sentinel + ZIP entry dates",
+    "sentinel_expected": [
+      "core.created",
+      "core.modified",
+      "core.lastPrinted",
+      "zip.entry_times"
+    ],
+    "size": 28247
+  },
+  "docs/rtf.rtf": {
+    "category": "docs",
+    "format": "rtf",
+    "fs_atime_before": 981173106,
+    "fs_mtime_before": 981173106,
+    "md5": "1a8ad54139952d9decebc9f04bc31d11",
+    "notes": "RTF info groups creatim/revtim/printim/buptim sentinel",
+    "sentinel_expected": [
+      "creatim",
+      "revtim",
+      "printim",
+      "buptim"
+    ],
+    "size": 282
+  },
+  "docs/txt.txt": {
+    "category": "docs",
+    "format": "txt",
+    "fs_atime_before": 981173106,
+    "fs_mtime_before": 981173106,
+    "md5": "3580e4ab681a14ca84a5dd3013813b3f",
+    "notes": "negative control: plain text has no embedded timestamps",
+    "sentinel_expected": [],
+    "size": 72
+  },
+  "docs/xlsx.xlsx": {
+    "category": "docs",
+    "format": "xlsx",
+    "fs_atime_before": 981173106,
+    "fs_mtime_before": 981173106,
+    "md5": "33aa16962009d6710445dd895b3ffac2",
+    "notes": "docProps/core.xml created/modified/lastPrinted sentinel + ZIP entry dates",
+    "sentinel_expected": [
+      "core.created",
+      "core.modified",
+      "core.lastPrinted",
+      "zip.entry_times"
+    ],
+    "size": 4898
+  },
+  "images/avif.avif": {
+    "category": "images",
+    "format": "avif",
+    "fs_atime_before": 981173106,
+    "fs_mtime_before": 981173106,
+    "md5": "a975ebe2565ad0fe958a35bdb591abe9",
+    "notes": "PIL-generated image; EXIF+XMP sentinel dates (GIF: XMP only)",
+    "sentinel_expected": [],
+    "size": 4164
+  },
+  "images/cr2.cr2": {
+    "category": "images",
+    "format": "cr2",
+    "fs_atime_before": 981173106,
+    "fs_mtime_before": 981173106,
+    "md5": "b918988d95353a6c9ca82e7721b46870",
+    "notes": "Canon CR2 (ExifTool test sample; written with ExifTool)",
+    "sentinel_expected": [
+      "EXIF dates",
+      "XMP dates"
+    ],
+    "size": 12364
+  },
+  "images/dng.dng": {
+    "category": "images",
+    "format": "dng",
+    "fs_atime_before": 981173106,
+    "fs_mtime_before": 981173106,
+    "md5": "5005d9a8cbd91e17521d850cc06d8c79",
+    "notes": "Adobe DNG (ExifTool test sample; written with ExifTool)",
+    "sentinel_expected": [
+      "EXIF dates",
+      "XMP dates"
+    ],
+    "size": 16596
+  },
+  "images/gif.gif": {
+    "category": "images",
+    "format": "gif",
+    "fs_atime_before": 981173106,
+    "fs_mtime_before": 981173106,
+    "md5": "ea7b3a8a2f751d486738317a583f78d8",
+    "notes": "PIL-generated image; EXIF+XMP sentinel dates (GIF: XMP only)",
+    "sentinel_expected": [],
+    "size": 6422
+  },
+  "images/heic.heic": {
+    "category": "images",
+    "format": "heic",
+    "fs_atime_before": 981173106,
+    "fs_mtime_before": 981173106,
+    "md5": "15c47d86414cde6b42813c59e778c6be",
+    "notes": "pillow_heif-generated; EXIF+XMP sentinel dates",
+    "sentinel_expected": [],
+    "size": 4231
+  },
+  "images/jpeg.jpg": {
+    "category": "images",
+    "format": "jpg",
+    "fs_atime_before": 981173106,
+    "fs_mtime_before": 981173106,
+    "md5": "acd3ad6abdfd90a885a01237511a51e8",
+    "notes": "PIL-generated image; EXIF+XMP sentinel dates (GIF: XMP only)",
+    "sentinel_expected": [],
+    "size": 4618
+  },
+  "images/nef.nef": {
+    "category": "images",
+    "format": "nef",
+    "fs_atime_before": 981173106,
+    "fs_mtime_before": 981173106,
+    "md5": "04e0084f50dea648337ba8283107b399",
+    "notes": "Nikon NEF (raw.pixls.us Nikon 1 J2 sample; written with ExifTool)",
+    "sentinel_expected": [
+      "EXIF dates",
+      "XMP dates"
+    ],
+    "size": 8500756
+  },
+  "images/png.png": {
+    "category": "images",
+    "format": "png",
+    "fs_atime_before": 981173106,
+    "fs_mtime_before": 981173106,
+    "md5": "14975de0da1dd06b303c259b0389bc49",
+    "notes": "PIL-generated image; EXIF+XMP sentinel dates (GIF: XMP only)",
+    "sentinel_expected": [],
+    "size": 1279
+  },
+  "images/svg.svg": {
+    "category": "images",
+    "format": "svg",
+    "fs_atime_before": 981173106,
+    "fs_mtime_before": 981173106,
+    "md5": "31707c07fbc03c6e9863263fb8e5be18",
+    "notes": "Generated clean SVG 1.1 with XMP side-metadata in <metadata>",
+    "sentinel_expected": [
+      "XMP CreateDate/ModifyDate/MetadataDate",
+      "XMP-photoshop DateCreated",
+      "dc:date"
+    ],
+    "size": 773
+  },
+  "images/tiff.tiff": {
+    "category": "images",
+    "format": "tiff",
+    "fs_atime_before": 981173106,
+    "fs_mtime_before": 981173106,
+    "md5": "c7c09ace7324f9135b4275314926704b",
+    "notes": "PIL-generated image; EXIF+XMP sentinel dates (GIF: XMP only)",
+    "sentinel_expected": [],
+    "size": 12802
+  },
+  "images/webp.webp": {
+    "category": "images",
+    "format": "webp",
+    "fs_atime_before": 981173106,
+    "fs_mtime_before": 981173106,
+    "md5": "b1c12338abd4176f0a0ed7ece1c8af75",
+    "notes": "PIL-generated image; EXIF+XMP sentinel dates (GIF: XMP only)",
+    "sentinel_expected": [],
+    "size": 3820
+  },
+  "video/3gp.3gp": {
+    "category": "video",
+    "format": "3gp",
+    "fs_atime_before": 981173106,
+    "fs_mtime_before": 981173106,
+    "md5": "f94230713bc0ee1dc84f98d059639b28",
+    "notes": "ffmpeg-generated test video; metadata creation_time/date=2001-02-03T04:05:06Z",
+    "sentinel_expected": [],
+    "size": 16407
+  },
+  "video/avi.avi": {
+    "category": "video",
+    "format": "avi",
+    "fs_atime_before": 981173106,
+    "fs_mtime_before": 981173106,
+    "md5": "74a2656987c3d3d02562d321068137d2",
+    "notes": "ffmpeg-generated test video; metadata creation_time/date=2001-02-03T04:05:06Z",
+    "sentinel_expected": [],
+    "size": 21800
+  },
+  "video/flv.flv": {
+    "category": "video",
+    "format": "flv",
+    "fs_atime_before": 981173106,
+    "fs_mtime_before": 981173106,
+    "md5": "7e1b9b2a23a6cc165b56a621304a3459",
+    "notes": "FLV (ExifTool Flash.flv sample; AMF0 metadatadate reset to sentinel)",
+    "sentinel_expected": [
+      "Flash MetadataDate (AMF0 Date)"
+    ],
+    "size": 1358
+  },
+  "video/m4a.m4a": {
+    "category": "video",
+    "format": "m4a",
+    "fs_atime_before": 981173106,
+    "fs_mtime_before": 981173106,
+    "md5": "94ddd6cfb677c17f9795c57e3affab52",
+    "notes": "ffmpeg-generated audio-only MP4; creation_time metadata",
+    "sentinel_expected": [],
+    "size": 9518
+  },
+  "video/mkv.mkv": {
+    "category": "video",
+    "format": "mkv",
+    "fs_atime_before": 981173106,
+    "fs_mtime_before": 981173106,
+    "md5": "3bb0ee742746fac58f00460ce0db2903",
+    "notes": "ffmpeg-generated test video; metadata creation_time/date=2001-02-03T04:05:06Z",
+    "sentinel_expected": [],
+    "size": 15933
+  },
+  "video/mov.mov": {
+    "category": "video",
+    "format": "mov",
+    "fs_atime_before": 981173106,
+    "fs_mtime_before": 981173106,
+    "md5": "0d305a76f605bd5d41bf59feef6c050f",
+    "notes": "ffmpeg-generated test video; metadata creation_time/date=2001-02-03T04:05:06Z",
+    "sentinel_expected": [],
+    "size": 16603
+  },
+  "video/mp4.mp4": {
+    "category": "video",
+    "format": "mp4",
+    "fs_atime_before": 981173106,
+    "fs_mtime_before": 981173106,
+    "md5": "6f265159c81f3395dbf41f864f3ef009",
+    "notes": "ffmpeg-generated test video; metadata creation_time/date=2001-02-03T04:05:06Z",
+    "sentinel_expected": [],
+    "size": 16576
+  },
+  "video/webm.webm": {
+    "category": "video",
+    "format": "webm",
+    "fs_atime_before": 981173106,
+    "fs_mtime_before": 981173106,
+    "md5": "191a5a2261a0935ba66446cce70d146d",
+    "notes": "ffmpeg-generated test video; metadata creation_time/date=2001-02-03T04:05:06Z",
+    "sentinel_expected": [],
+    "size": 10703
+  },
+  "video/wmv.wmv": {
+    "category": "video",
+    "format": "wmv",
+    "fs_atime_before": 981173106,
+    "fs_mtime_before": 981173106,
+    "md5": "0c59ce54699becf0aaa63176492ca863",
+    "notes": "ASF/WMV generated by ffmpeg with sentinel creation_time",
+    "sentinel_expected": [
+      "ASF CreationDate (FILETIME)"
+    ],
+    "size": 17017
+  }
+}

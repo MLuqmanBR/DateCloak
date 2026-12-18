@@ -1,0 +1,2 @@
+Timestamp proof plain text file.
+No embedded dates exist in plain text.

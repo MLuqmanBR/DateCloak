@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">DateCloak</string>
+    <string name="tagline">Rewrite the when.</string>
+    <string name="apply_channel">Timestamp rewrite progress</string>
+    <string name="apply_channel_desc">Shows progress while DateCloak replaces timestamps</string>
+    <string name="cancel">Cancel</string>
+    <string name="continue_label">Continue</string>
+    <string name="choose_files">Choose files</string>
+    <string name="choose_folder">Choose folder</string>
+    <string name="select_all">Select all in folder</string>
+    <string name="replace_timestamps">Replace timestamps</string>
+    <string name="scan_selected">Scan selected files</string>
+    <string name="done">Done</string>
+    <string name="view_details">View details</string>
+    <string name="share_report">Share report</string>
+    <string name="home">Home</string>
+    <string name="activity">Activity</string>
+    <string name="settings">Settings</string>
+    <string name="ready">Ready</string>
+    <string name="warnings">Warnings</string>
+    <string name="unsupported">Unsupported</string>
+    <string name="grant_shizuku">Grant Shizuku access</string>
+    <string name="retry">Retry</string>
+    <string name="shizuku_not_installed_title">Shizuku is not installed</string>
+    <string name="shizuku_not_installed_body">DateCloak uses Shizuku to run its file engine as the shell user (UID 2000). Install Shizuku and start it over wireless debugging or ADB, then return here.</string>
+    <string name="shizuku_not_running_title">Shizuku is not running</string>
+    <string name="shizuku_not_running_body">Start Shizuku from its app (wireless debugging or ADB), then tap Retry. DateCloak never asks for permission on its own.</string>
+    <string name="shizuku_permission_title">Shizuku access needed</string>
+    <string name="shizuku_permission_body">Shizuku must be running and DateCloak needs its permission to bind the shell UserService. Tap the button below; the system dialog is shown by Shizuku.</string>
+    <string name="shizuku_ready">Shizuku connected</string>
+    <string name="shizuku_checking">Checking Shizuku…</string>
+    <string name="privacy_note">Everything happens on this device. No file contents leave your phone, and no uploads or accounts exist.</string>
+    <string name="recent_jobs">Recent jobs</string>
+    <string name="no_jobs_yet">No jobs yet. Pick files to rewrite their timestamps.</string>
+</resources>

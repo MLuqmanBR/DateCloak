@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- soft shadow below the 3D clock -->
+    <path
+        android:pathData="M31,73.5 a24,6.5 0 1,0 48,0 a24,6.5 0 1,0 -48,0 Z"
+        android:fillColor="#050816"
+        android:fillAlpha="0.45" />
+
+    <!-- back half of the orbit ring -->
+    <path
+        android:pathData="M81.5,54 A27.5,24 0 0,0 26.5,54"
+        android:fillColor="#00000000"
+        android:strokeColor="#8B7CF6"
+        android:strokeWidth="2.6"
+        android:strokeLineCap="round"
+        android:strokeAlpha="0.55" />
+
+    <!-- motion echoes trailing the spinning disc -->
+    <group
+        android:rotation="-20"
+        android:pivotX="54"
+        android:pivotY="54"
+        android:translationX="-3.5dp">
+        <path
+            android:pathData="M54,38 A20.5,14 0 0,0 54,66"
+            android:fillColor="#00000000"
+            android:strokeColor="#8B7CF6"
+            android:strokeWidth="3.0"
+            android:strokeLineCap="round"
+            android:strokeAlpha="0.60" />
+    </group>
+    <group
+        android:rotation="-20"
+        android:pivotX="54"
+        android:pivotY="54"
+        android:translationX="-6.5dp">
+        <path
+            android:pathData="M54,38 A20.5,14 0 0,0 54,66"
+            android:fillColor="#00000000"
+            android:strokeColor="#5EEAD4"
+            android:strokeWidth="2.0"
+            android:strokeLineCap="round"
+            android:strokeAlpha="0.35" />
+    </group>
+
+    <!-- 3D clock disc: extruded rim + tilted face -->
+    <group
+        android:rotation="-20"
+        android:pivotX="54"
+        android:pivotY="54">
+        <path
+            android:pathData="M33.5,58.5 a20.5,14 0 1,0 41,0 a20.5,14 0 1,0 -41,0 Z"
+            android:strokeColor="#5EEAD4"
+            android:strokeWidth="1.1"
+            android:strokeAlpha="0.55">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="0"
+                    android:startY="44"
+                    android:endX="0"
+                    android:endY="74">
+                    <item android:offset="0" android:color="#FFB3A6FF" />
+                    <item android:offset="1" android:color="#FF4E41C4" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <path
+            android:pathData="M33.5,52 a20.5,14 0 1,0 41,0 a20.5,14 0 1,0 -41,0 Z"
+            android:strokeColor="#F7F2E8"
+            android:strokeWidth="4.4">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="0"
+                    android:startY="38"
+                    android:endX="0"
+                    android:endY="66">
+                    <item android:offset="0" android:color="#FF303E84" />
+                    <item android:offset="1" android:color="#FF121A40" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- ticks -->
+        <path android:pathData="M54,41.5 L54,44.9" android:fillColor="#00000000" android:strokeColor="#F7F2E8" android:strokeWidth="2.6" android:strokeLineCap="round" android:strokeAlpha="0.88" />
+        <path android:pathData="M67.5,52 L64.1,52" android:fillColor="#00000000" android:strokeColor="#F7F2E8" android:strokeWidth="2.6" android:strokeLineCap="round" android:strokeAlpha="0.88" />
+        <path android:pathData="M54,62.5 L54,59.1" android:fillColor="#00000000" android:strokeColor="#F7F2E8" android:strokeWidth="2.6" android:strokeLineCap="round" android:strokeAlpha="0.88" />
+        <path android:pathData="M40.5,52 L43.9,52" android:fillColor="#00000000" android:strokeColor="#F7F2E8" android:strokeWidth="2.6" android:strokeLineCap="round" android:strokeAlpha="0.88" />
+
+        <!-- hands -->
+        <path android:pathData="M54,52 L44.8,46.2" android:fillColor="#00000000" android:strokeColor="#F7F2E8" android:strokeWidth="4.2" android:strokeLineCap="round" />
+        <path android:pathData="M54,52 L66.4,41.2" android:fillColor="#00000000" android:strokeColor="#F7F2E8" android:strokeWidth="4.2" android:strokeLineCap="round" />
+
+        <!-- hub -->
+        <path android:pathData="M50.8,52 a3.2,2.8 0 1,0 6.4,0 a3.2,2.8 0 1,0 -6.4,0 Z" android:fillColor="#F7F2E8" />
+    </group>
+
+    <!-- front half of the orbit arrow: left -> bottom -> right -> up -->
+    <path
+        android:pathData="M26.5,54 A27.5,24 0 0,0 81.5,54"
+        android:fillColor="#00000000"
+        android:strokeWidth="5.0"
+        android:strokeLineCap="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:type="linear"
+                android:startX="0"
+                android:startY="108"
+                android:endX="108"
+                android:endY="0">
+                <item android:offset="0" android:color="#FF6D5DF6" />
+                <item android:offset="0.55" android:color="#FF8B7CF6" />
+                <item android:offset="1" android:color="#FF5EEAD4" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path
+        android:pathData="M81.5,40.5 L76.8,52.5 L86.2,52.5 Z"
+        android:fillColor="#5EEAD4" />
+</vector>
